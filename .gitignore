@@ -1,0 +1,25 @@
+# Cadence / EDA simulation databases and waveform dumps
+INCA_libs/
+waves.shm/
+fv/
+.simvision/
+.cadence/
+
+# Tool logs and command scripts
+*.log
+*.log*
+*.history
+*.key
+*.cmd
+*.cmd*
+*.diag
+*.lock
+*.tstamp
+*.dd
+*.dd.bak
+*.old
+* (copy).*
+
+# OS generated files
+.DS_Store
+Thumbs.db
